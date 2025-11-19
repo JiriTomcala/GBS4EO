@@ -1,0 +1,15 @@
+[project]
+name = "vlq-qkc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+dependencies = [
+    "ipython",
+    "iqm-client[cli,qiskit]==29.2",
+    "pennylane-qiskit",
+    "pennylane",
+    "qiskit-aer",
+    "qiskit==1.2.4",
+    "quimb",
+    "optuna",
+]
